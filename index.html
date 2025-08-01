@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wikipedia Query</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/archive/8/80/20100615232840!Wikipedia-logo-v2.svg"
+        alt="Wikipedia Logo"
+        class="wiki_logo"
+      />
+      <h1>Wikipedia <span>Query</span></h1>
+    </header>
+    <main>
+      <form id="queryForm">
+        <input
+          type="search"
+          id="queryInput"
+          placeholder="Enter your query"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="resultsContainer"></div>
+      <div id="errorMessage" class="hidden">
+        <p>Sorry, we couldn't find any results for your query.</p>
+      </div>
+      <div id="loading">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </main>
+  </body>
+</html>
